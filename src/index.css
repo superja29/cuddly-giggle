@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { 
+    @apply bg-surface text-on-surface antialiased;
+    font-family: 'Lexend', sans-serif; 
+  }
+}
+
+@layer utilities {
+  .glass-nav {
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+  .hero-gradient {
+    background: radial-gradient(circle at top right, rgba(19, 91, 236, 0.08), transparent 40%),
+                radial-gradient(circle at bottom left, rgba(19, 91, 236, 0.05), transparent 40%);
+  }
+}
